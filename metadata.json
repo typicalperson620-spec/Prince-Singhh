@@ -1,0 +1,6 @@
+{
+  "name": "RES. APN PUBLIC SCHOOL",
+  "description": "A school website with admin panel to manage content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
